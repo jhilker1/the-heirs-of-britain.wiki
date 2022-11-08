@@ -1,2 +1,4 @@
-#+title: Shortcodes
+This page serves to document the shortcodes available for use on the site.
+
+* TODO Infobox
 
