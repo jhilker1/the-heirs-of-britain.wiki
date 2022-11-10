@@ -1,4 +1,6 @@
-This page serves to document the shortcodes available for use on the site.
+This page serves to document the shortcodes available for use on the site. While there is only one on the site, 
 
 * TODO Infobox
-
+```
+{{infobox}}
+```
