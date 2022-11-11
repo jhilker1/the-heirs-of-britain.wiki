@@ -1,4 +1,4 @@
-This page serves to document the shortcodes available for use on the site. While there is only one on the site, 
+This page serves to document the shortcodes available for use on the site. While there is only one on the site currently, if you add any later you can document them here.
 
 * Infobox
 An infobox for any PCs, NPCs, locations, etc. Basically any side notes. Note that the header is required for your markdown for the table.
